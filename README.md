@@ -24,3 +24,5 @@
 🌱 My goal is to grow as a skilled developer and data professional while creating useful, impactful, and socially meaningful technology. I’m always open to learning new tools, exploring new domains, and taking on challenges that help me improve.
 
 ✨ “Small steps every day lead to big achievements.”
+
+hi
